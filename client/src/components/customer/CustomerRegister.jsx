@@ -34,7 +34,7 @@ function CustomerRegister() {
     <div className="d-flex justify-content-center mt-5">
       <div className="card shadow p-4" style={{ width: "400px" }}>
         
-        <h4 className="text-center mb-4">Customer Registration</h4>
+        <h4 className="text-center mb-4">Add new customer</h4>
 
         {/* Name */}
         <div className="mb-3">
