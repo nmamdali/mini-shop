@@ -17,6 +17,7 @@ export default function Header() {
       <nav className="nav gap-4">
         <Link className="nav-link" to="/clist">Product List</Link>
         <Link className="nav-link" to="/cart">Cart</Link>
+        <Link className="nav-link" to="/profile">Profile</Link>
         <Link className="nav-link text-danger" to="/" onClick={() => dispatch(logout())}>
           Logout
         </Link>

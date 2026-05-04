@@ -8,7 +8,7 @@ import Header from './Header'
 import CustomerRegister from "./components/customer/CustomerRegister"
 import Login from './Login'
 import ProtectedRoute from "./ProtectedRoute";
-
+import Profile from './components/customer/Profile';
 function App() {
 
   return (
@@ -20,6 +20,14 @@ function App() {
                     <Route path="/" element={<Login />} />
                     <Route path="/custReg" element={<CustomerRegister />} />
                     {/* Customer Routes */}
+                    <Route
+                      path="/profile"
+                      element={
+                        <ProtectedRoute allowedRoles="customer">
+                          <Profile />
+                        </ProtectedRoute>
+                      }
+                    />
                     <Route
                       path="/clist"
                       element={
